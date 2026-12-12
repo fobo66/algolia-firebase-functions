@@ -46,7 +46,7 @@
     "@tsconfig/node26": "26.0.2",
     "@tsconfig/strictest": "2.0.9",
     "@vitest/coverage-v8": "5.1.2",
-    "firebase-functions-test": "3.5.0",
+    "firebase-functions-test": "4.0.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "typedoc": "0.28.20",
